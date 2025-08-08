@@ -1,0 +1,223 @@
+l>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sultan Salahuddin Ayyubi</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      background-color: #111;
+      border-bottom: 2px solid #222;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: all 0.3s ease;
+      overflow-x: auto; /* ✅ موبائل پر اسکرول کے لیے */
+    }
+
+    header.shrink {
+      padding: 5px 20px;
+    }
+
+    .logo {
+      height: 60px;
+      width: 60px;
+      flex-shrink: 0;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: nowrap; /* ✅ ہمیشہ ہوریزونٹل */
+      align-items: center;
+      gap: 12px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      color: #00ffff;
+    }
+
+    #google_translate_element {
+      margin-left: 10px;
+      flex-shrink: 0;
+    }
+
+    /* ===== MAIN CONTENT ===== */
+    .page-title {
+      text-align: center;
+      font-size: 24px;
+      border-bottom: 2px solid #fff;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin: 100px auto 20px; /* space for fixed header */
+    }
+
+    .section {
+      padding: 30px 15px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section h2 {
+      color: #00ffff;
+      font-size: 26px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .section p {
+      font-size: 16px;
+      text-align: center;
+    }
+
+    /* ✅ ویڈیوز اور امیجز ریسپانسیو */
+    .content-media {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .content-media iframe,
+    .content-media video,
+    .content-media img {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      border-radius: 8px;
+      background: #111;
+    }
+
+    /* سبسکرائب بٹن */
+    .subscribe-btn {
+      background-color: #ff0000;
+      color: #ffffff;
+      padding: 8px 18px;
+      border: none;
+      border-radius: 50px;
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 14px;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .subscribe-btn:hover {
+      background-color: #cc0000;
+    }
+
+    /* ===== موبائل ویو ===== */
+    @media (max-width: 768px) {
+      nav {
+        gap: 8px;
+      }
+      nav a {
+        font-size: 12px;
+      }
+      .logo {
+        height: 50px;
+        width: 50px;
+      }
+      .page-title {
+        font-size: 18px;
+      }
+    }
+  </style>
+
+  <!-- 🌐 Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'ur,en,tr,hi,bn,pa',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+
+<body>
+
+  <!-- 🔝 Header -->
+  <header>
+    <img src="awais1.png" alt="AA Official Logo" class="logo" />
+    <nav>
+      <a href="awais.html">Home</a>
+      <a href="#about">About Us</a>
+      <a href="orhan.html">Yükselişe: Orhan Gazi</a>
+      <a href="salahuddin.html">Sultan Salahuddin Ayyubi</a>
+      <a href="mehmed.html">Sultan Muhammad Fatih</a>
+      <a href="help.html">Help</a>
+      <a href="#subscribe" class="subscribe-btn">Subscribe</a>
+      <div id="google_translate_element"></div>
+    </nav>
+  </header>
+
+  <!-- 📄 Page Title -->
+  <div style="text-align:center;">
+    <h1 class="page-title">کرولوش عثمان سیزن سیون / یکسیلیش اورہان غازی</h1>
+  </div>
+
+  <!-- 📄 Content Section -->
+  <div class="section">
+    <h2>Sultan Salahuddin Ayyubi – Season 2</h2>
+    <p>یہاں آپ کا مواد ہوگا...</p>
+
+    <!-- مثال کے طور پر ویڈیوز / امیجز -->
+    <div class="content-media">
+      <!-- یوٹیوب ویڈیو -->
+      <iframe src="https://www.youtube.com/embed/yourvideoid" frameborder="0" allowfullscreen></iframe>
+
+      <!-- گوگل ڈرائیو ویڈیو -->
+      <iframe src="https://drive.google.com/file/d/FILE_ID/preview" allow="autoplay"></iframe>
+
+      <!-- لوکل ویڈیو -->
+      <video controls>
+        <source src="yourvideo.mp4" type="video/mp4">
+      </video>
+
+      <!-- امیج -->
+      <img src="yourimage.jpg" alt="Example Image">
+    </div>
+  </div>
+
+  <script>
+    // Shrink header on scroll
+    window.addEventListener("scroll", function() {
+      const header = document.querySelector("header");
+      if (window.scrollY > 50) {
+        header.classList.add("shrink");
+      } else {
+        header.classList.remove("shrink");
+      }
+    });
+  </script>
+
+</body>
+</html>
